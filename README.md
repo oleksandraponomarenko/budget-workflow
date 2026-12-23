@@ -21,7 +21,7 @@ Oleksandra Ponomarenko designed and directed the workflow described in this case
 | --- | --- | --- | --- |
 | Workflow design | Turned paper notes and budget discussions into a recurring cycle of planning, reconciliation and review. Defined rules for reserves, earmarked funds and commitments. | Matched supplied records, surfaced unresolved entries and compared actuals with the plan. | [Workflow evolution and review cycle](docs/budget-workflow-overview.md#how-it-evolved) |
 | Analytical review and model design | Challenged the inference that high spending implied frequent use. Distinguished home care, salon services and aesthetics so that costs could be interpreted across months. | Implemented the revised category split and checked totals. | [Documented correction](#9-correction-log) and [category model](docs/categories.md) |
-| Agent instruction design | Identified that a list of payment options left the synthesis to her. Turned that finding into written requirements for a reasoned recommendation and explicit uncertainty. | Calculated the payment scenarios and revised the recommendation after she supplied the missing constraints. | [Interaction and correction](docs/budget-collaboration-case.md#how-i-corrected-the-workflow) and [operating instructions](docs/budget-agent-instructions.md) |
+| Agent instruction design | Asked the agent to use the budget to assess the options. Explained the attention cost of another payment schedule and set out when she would use her existing credit limit. | Recommended no-fee installments to preserve cash, compared the alternatives, and explained why it ultimately favored paying upfront given the clarified constraints. | [Interaction and correction](docs/budget-collaboration-case.md#how-i-corrected-the-workflow) and [operating instructions](docs/budget-agent-instructions.md) |
 | Decision authority and verification | Interpreted ambiguous records, clarified what payments covered and retained authority over purchases and payments. | Reconciled the evidence she supplied and flagged ambiguity for review. | [Division of responsibilities](docs/budget-collaboration-case.md#the-workflow-i-designed) |
 
 ## 1. What the assistant adds
@@ -113,7 +113,7 @@ The owner can reject a recommendation, supply context, defer a purchase or chang
 | High spending implies frequent use | Products last several months | Separate home care, salon and aesthetics. Review three months together |
 | A family transfer is ordinary support | It reimburses a veterinary visit | Attribute the expense to Rio in B, once |
 | A class always needs a separate ticket | Group price includes admission | Keep March at 35 |
-| A menu of payment options is sufficient | Owner wants a reasoned recommendation | Compare timing, constraints and uncertainty before the owner decides |
+| No-fee installments preserve cash this month | Another schedule costs attention. Existing credit would cover other expenses only if needed before payday | The agent compared cash needs now with future obligations and explained why it ultimately favored paying upfront |
 
 The first and last rows summarize documented feedback. The middle rows are fictional tests.
 
