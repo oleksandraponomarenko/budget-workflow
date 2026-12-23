@@ -1,0 +1,196 @@
+Month,Payment,Visit,Line,Category,Item,For,Home,Paid,Case
+Jan,Jan-01,Jan-01,L01,Food,Market groceries,Owner,A,120,1
+Jan,Jan-02,Jan-02,L02,Food,Delivered groceries,Owner,A,45,1
+Jan,Jan-03,Jan-03,L03,Food,Prepared meal,Owner,A,24,1
+Jan,Jan-03,Jan-03,L04,Food,Delivery fee,Owner,A,5,1
+Jan,Jan-03,Jan-03,L05,Food,Tip,Owner,A,2,1
+Jan,Jan-06,Jan-06,L06,Food,Coffee,Owner,A,9,1
+Jan,Jan-08,Jan-08,L08,Transport,Commute taxi,Owner,A,18,2
+Jan,Jan-10,Jan-10,L10,Transport,Transit pass,Owner,A,16,2
+Jan,Jan-11,Jan-11,L11,Home care,Cream,Owner,A,18,3
+Jan,Jan-13,Jan-13,L13,Home care,Hygiene,Owner,A,8,3
+Jan,Jan-14,Jan-14,L14,Salon,Manicure,Owner,A,25,3
+Jan,Jan-18,Jan-18,L18,Pets,Food,Pip,A,21,5
+Jan,Jan-20,Jan-20,L20,Pets,Toys,Pip,A,6,5
+Jan,Jan-21,Jan-21,L21,Pets,Maltese grooming,Pip,A,32,5
+Jan,Jan-25,Jan-25,L25,Pets,Food,Rio,B,46,6
+Jan,Jan-27,Jan-27,L27,Pets,Toys,Rio,B,6,6
+Jan,Jan-31,Jan-31,L31,Family,Parent support,Parent,B,85,7
+Jan,Jan-32,Jan-32,L32,Family,Study allowance,Adult child,C,65,7
+Jan,Jan-35,Jan-ICE,L35,Skating,Rink entry,Owner,A,14,8
+Jan,Jan-36,Jan-ICE,L36,Skating,Private coach,Owner,A,38,8
+Jan,Jan-39,Jan-39,L39,Health,Quarterly supply,Owner,A,72,9
+Jan,Jan-42,Jan-42,L42,Work tools,Design software,Owner,A,12,10
+Jan,Jan-43,Jan-43,L43,Work tools,AI workspace,Owner,A,19,10
+Jan,Jan-44,Jan-44,L44,Leisure,Streaming,Owner,A,7,10
+Jan,Jan-45,Jan-45,L45,Leisure,Books,Owner,A,8,10
+Jan,Jan-48,Jan-48,L48,Instalments,Device payment,Owner,A,45,11
+Jan,Jan-50,Jan-50,L50,Household,Supplies,Owner,A,14,12
+Jan,Jan-51,Jan-51,L51,Utilities,Energy,Owner,A,68,12
+Jan,Jan-52,Jan-52,L52,Utilities,Internet,Owner,A,11,12
+Jan,Jan-55,Jan-55,L55,Giving,Donation,Owner,A,5,7
+Feb,Feb-01,Feb-01,L01,Food,Market groceries,Owner,A,130,1
+Feb,Feb-02,Feb-02,L02,Food,Delivered groceries,Owner,A,51,1
+Feb,Feb-03,Feb-03,L03,Food,Prepared meal,Owner,A,32,1
+Feb,Feb-03,Feb-03,L04,Food,Delivery fee,Owner,A,5,1
+Feb,Feb-03,Feb-03,L05,Food,Tip,Owner,A,2,1
+Feb,Feb-06,Feb-06,L06,Food,Coffee,Owner,A,14,1
+Feb,Feb-07,Feb-07,L07,Food,Restaurant,Owner,A,22,1
+Feb,Feb-08,Feb-08,L08,Transport,Commute taxi,Owner,A,24,2
+Feb,Feb-10,Feb-10,L10,Transport,Transit pass,Owner,A,16,2
+Feb,Feb-11,Feb-11,L11,Home care,Cream,Owner,A,20,3
+Feb,Feb-12,Feb-12,L12,Home care,Hair colour,Owner,A,12,3
+Feb,Feb-13,Feb-13,L13,Home care,Hygiene,Owner,A,8,3
+Feb,Feb-14,Feb-14,L14,Salon,Manicure,Owner,A,25,3
+Feb,Feb-16,Feb-16,L16,Salon,Haircut,Owner,A,24,3
+Feb,Feb-ZOO,Feb-ZOO,L18,Pets,Food,Pip,A,21,5
+Feb,Feb-19,Feb-19,L19,Pets,Prevention,Pip,A,15,5
+Feb,Feb-ZOO,Feb-ZOO,L20,Pets,Toys,Pip,A,7,5
+Feb,Feb-22,Feb-22,L22,Pets,Eye follow-up,Pip,A,18,5
+Feb,Feb-ZOO,Feb-ZOO,L25,Pets,Food,Rio,B,46,6
+Feb,Feb-26,Feb-26,L26,Pets,Prevention,Rio,B,15,6
+Feb,Feb-29,Feb-29,L29,Pets,Nail care,Rio,B,9,6
+Feb,Feb-31,Feb-31,L31,Family,Parent support,Parent,B,85,7
+Feb,Feb-32,Feb-32,L32,Family,Study allowance,Adult child,C,65,7
+Feb,Feb-35,Feb-ICE,L35,Skating,Rink entry,Owner,A,14,8
+Feb,Feb-36,Feb-ICE,L36,Skating,Private coach,Owner,A,38,8
+Feb,Feb-38,Feb-38,L38,Skating,Blade sharpening,Owner,A,8,8
+Feb,Feb-42,Feb-42,L42,Work tools,Design software,Owner,A,12,10
+Feb,Feb-43,Feb-43,L43,Work tools,AI workspace,Owner,A,19,10
+Feb,Feb-44,Feb-44,L44,Leisure,Streaming,Owner,A,7,10
+Feb,Feb-45,Feb-45,L45,Leisure,Books,Owner,A,13,10
+Feb,Feb-48,Feb-48,L48,Instalments,Device payment,Owner,A,45,11
+Feb,Feb-50,Feb-50,L50,Household,Supplies,Owner,A,14,12
+Feb,Feb-51,Feb-51,L51,Utilities,Energy,Owner,A,66,12
+Feb,Feb-52,Feb-52,L52,Utilities,Internet,Owner,A,11,12
+Feb,Feb-54,Feb-54,L54,Clothing,Shoes,Owner,A,32,12
+Feb,Feb-55,Feb-55,L55,Giving,Donation,Owner,A,5,7
+Feb,Feb-ZOO,Feb-ZOO,L56,Pets,Winter jacket,Pip,A,24,5
+Feb,Feb-ZOO,Feb-ZOO,L57,Pets,Treats,Pip,A,6,5
+Feb,Feb-ZOO,Feb-ZOO,L58,Pets,Treats,Rio,B,8,6
+Mar,Mar-01,Mar-01,L01,Food,Market groceries,Owner,A,142,1
+Mar,Mar-02,Mar-02,L02,Food,Delivered groceries,Owner,A,34,1
+Mar,Mar-03,Mar-03,L03,Food,Prepared meal,Owner,A,26,1
+Mar,Mar-03,Mar-03,L04,Food,Delivery fee,Owner,A,5,1
+Mar,Mar-03,Mar-03,L05,Food,Tip,Owner,A,2,1
+Mar,Mar-06,Mar-06,L06,Food,Coffee,Owner,A,12,1
+Mar,Mar-08,Mar-08,L08,Transport,Commute taxi,Owner,A,22,2
+Mar,Mar-09,Mar-09,L09,Transport,Vet taxi,Pip,A,12,2
+Mar,Mar-10,Mar-10,L10,Transport,Transit pass,Owner,A,16,2
+Mar,Mar-11a,Mar-11a,L11,Home care,Cream,Owner,A,42,3
+Mar,Mar-11b,Mar-11b,L11,Home care,Cream,Owner,A,42,3
+Mar,Mar-13,Mar-13,L13,Home care,Hygiene,Owner,A,8,3
+Mar,Mar-14,Mar-14,L14,Salon,Manicure,Owner,A,25,3
+Mar,Mar-15,Mar-15,L15,Salon,Pedicure,Owner,A,20,3
+Mar,Mar-18,Mar-18,L18,Pets,Food,Pip,A,21,5
+Mar,Mar-21,Mar-21,L21,Pets,Maltese grooming,Pip,A,32,5
+Mar,Mar-23,Mar-23,L23,Pets,Vet exam,Pip,A,28,5
+Mar,Mar-25,Mar-25,L25,Pets,Food,Rio,B,46,6
+Mar,Mar-31,Mar-31,L31,Family,Parent support,Parent,B,85,7
+Mar,Mar-32,Mar-32,L32,Family,Study allowance,Adult child,C,65,7
+Mar,Mar-33,Mar-33,L33,Gifts,Birthday gift,Adult child,C,30,7
+Mar,Mar-37,Mar-ICE,L37,Skating,Group incl ice,Owner,A,35,8
+Mar,Mar-40,Mar-40,L40,Health,Check-up,Owner,A,18,9
+Mar,Mar-42,Mar-42,L42,Work tools,Design software,Owner,A,12,10
+Mar,Mar-43,Mar-43,L43,Work tools,AI workspace,Owner,A,19,10
+Mar,Mar-44,Mar-44,L44,Leisure,Streaming,Owner,A,7,10
+Mar,Mar-47,Mar-47,L47,Writing,Editorial review,Owner,A,50,10
+Mar,Mar-48,Mar-48,L48,Instalments,Device payment,Owner,A,45,11
+Mar,Mar-50,Mar-50,L50,Household,Supplies,Owner,A,14,12
+Mar,Mar-51,Mar-51,L51,Utilities,Energy,Owner,A,54,12
+Mar,Mar-52,Mar-52,L52,Utilities,Internet,Owner,A,11,12
+Mar,Mar-53,Mar-53,L53,Legal,Document fees,Owner,A,25,12
+Mar,Mar-55,Mar-55,L55,Giving,Donation,Owner,A,5,7
+Apr,Apr-01,Apr-01,L01,Food,Market groceries,Owner,A,125,1
+Apr,Apr-02,Apr-02,L02,Food,Delivered groceries,Owner,A,42,1
+Apr,Apr-03,Apr-03,L03,Food,Prepared meal,Owner,A,19,1
+Apr,Apr-03,Apr-03,L04,Food,Delivery fee,Owner,A,5,1
+Apr,Apr-03,Apr-03,L05,Food,Tip,Owner,A,2,1
+Apr,Apr-06,Apr-06,L06,Food,Coffee,Owner,A,11,1
+Apr,Apr-07,Apr-07,L07,Food,Restaurant,Owner,A,24,1
+Apr,Apr-08,Apr-08,L08,Transport,Commute taxi,Owner,A,30,2
+Apr,Apr-10,Apr-10,L10,Transport,Transit pass,Owner,A,16,2
+Apr,Apr-12,Apr-12,L12,Home care,Hair colour,Owner,A,12,3
+Apr,Apr-13,Apr-13,L13,Home care,Hygiene,Owner,A,8,3
+Apr,Apr-14,Apr-14,L14,Salon,Manicure,Owner,A,30,3
+Apr,Apr-18,Apr-18,L18,Pets,Food,Pip,A,21,5
+Apr,Apr-20,Apr-20,L20,Pets,Toys,Pip,A,6,5
+Apr,Apr-25,Apr-25,L25,Pets,Food,Rio,B,46,6
+Apr,Apr-27,Apr-27,L27,Pets,Toys,Rio,B,6,6
+Apr,Apr-28,Apr-28,L28,Pets,Boxer vet visit,Rio,B,41,6
+Apr,Apr-31,Apr-31,L31,Family,Parent support,Parent,B,85,7
+Apr,Apr-32,Apr-32,L32,Family,Study allowance,Adult child,C,65,7
+Apr,Apr-35,Apr-ICE,L35,Skating,Rink entry,Owner,A,14,8
+Apr,Apr-36,Apr-ICE,L36,Skating,Private coach,Owner,A,38,8
+Apr,Apr-39,Apr-39,L39,Health,Quarterly supply,Owner,A,72,9
+Apr,Apr-42,Apr-42,L42,Work tools,Design software,Owner,A,12,10
+Apr,Apr-43,Apr-43,L43,Work tools,AI workspace,Owner,A,19,10
+Apr,Apr-44,Apr-44,L44,Leisure,Streaming,Owner,A,7,10
+Apr,Apr-45,Apr-45,L45,Leisure,Books,Owner,A,15,10
+Apr,Apr-48,Apr-48,L48,Instalments,Device payment,Owner,A,45,11
+Apr,Apr-49,Apr-49,L49,Household,Repair,Owner,A,55,12
+Apr,Apr-50,Apr-50,L50,Household,Supplies,Owner,A,14,12
+Apr,Apr-51,Apr-51,L51,Utilities,Energy,Owner,A,42,12
+Apr,Apr-52,Apr-52,L52,Utilities,Internet,Owner,A,11,12
+Apr,Apr-55,Apr-55,L55,Giving,Donation,Owner,A,5,7
+May,May-01,May-01,L01,Food,Market groceries,Owner,A,136,1
+May,May-02,May-02,L02,Food,Delivered groceries,Owner,A,48,1
+May,May-03,May-03,L03,Food,Prepared meal,Owner,A,27,1
+May,May-03,May-03,L04,Food,Delivery fee,Owner,A,5,1
+May,May-03,May-03,L05,Food,Tip,Owner,A,2,1
+May,May-06,May-06,L06,Food,Coffee,Owner,A,9,1
+May,May-08,May-08,L08,Transport,Commute taxi,Owner,A,16,2
+May,May-10,May-10,L10,Transport,Transit pass,Owner,A,16,2
+May,May-13,May-13,L13,Home care,Hygiene,Owner,A,8,3
+May,May-14,May-14,L14,Salon,Manicure,Owner,A,30,3
+May,May-16,May-16,L16,Salon,Haircut,Owner,A,24,3
+May,May-18,May-18,L18,Pets,Food,Pip,A,21,5
+May,May-19,May-19,L19,Pets,Prevention,Pip,A,15,5
+May,May-21,May-21,L21,Pets,Maltese grooming,Pip,A,32,5
+May,May-24,May-24,L24,Pets,Travel carrier,Pip,A,38,5
+May,May-25,May-25,L25,Pets,Food,Rio,B,46,6
+May,May-26,May-26,L26,Pets,Prevention,Rio,B,15,6
+May,May-29,May-29,L29,Pets,Nail care,Rio,B,9,6
+May,May-31,May-31,L31,Family,Parent support,Parent,B,85,7
+May,May-32,May-32,L32,Family,Study allowance,Adult child,C,65,7
+May,May-35,May-ICE,L35,Skating,Rink entry,Owner,A,14,8
+May,May-36,May-ICE,L36,Skating,Private coach,Owner,A,38,8
+May,May-41,May-41,L41,Health,Dental care,Owner,A,45,9
+May,May-43,May-43,L43,Work tools,AI workspace,Owner,A,19,10
+May,May-44,May-44,L44,Leisure,Streaming,Owner,A,7,10
+May,May-45,May-45,L45,Leisure,Books,Owner,A,6,10
+May,May-46,May-46,L46,Education,Course,Owner,A,60,10
+May,May-48,May-48,L48,Instalments,Device payment,Owner,A,45,11
+May,May-50,May-50,L50,Household,Supplies,Owner,A,14,12
+May,May-51,May-51,L51,Utilities,Energy,Owner,A,36,12
+May,May-52,May-52,L52,Utilities,Internet,Owner,A,11,12
+May,May-55,May-55,L55,Giving,Donation,Owner,A,5,7
+Jun,Jun-01,Jun-01,L01,Food,Market groceries,Owner,A,130,1
+Jun,Jun-02,Jun-02,L02,Food,Delivered groceries,Owner,A,39,1
+Jun,Jun-03,Jun-03,L03,Food,Prepared meal,Owner,A,25,1
+Jun,Jun-03,Jun-03,L04,Food,Delivery fee,Owner,A,5,1
+Jun,Jun-03,Jun-03,L05,Food,Tip,Owner,A,2,1
+Jun,Jun-06,Jun-06,L06,Food,Coffee,Owner,A,12,1
+Jun,Jun-07,Jun-07,L07,Food,Restaurant,Owner,A,28,1
+Jun,Jun-08,Jun-08,L08,Transport,Commute taxi,Owner,A,18,2
+Jun,Jun-10,Jun-10,L10,Transport,Transit pass,Owner,A,16,2
+Jun,Jun-11,Jun-11,L11,Home care,Cream,Owner,A,16,3
+Jun,Jun-12,Jun-12,L12,Home care,Hair colour,Owner,A,12,3
+Jun,Jun-13,Jun-13,L13,Home care,Hygiene,Owner,A,8,3
+Jun,Jun-14,Jun-14,L14,Salon,Manicure,Owner,A,30,3
+Jun,Jun-15,Jun-15,L15,Salon,Pedicure,Owner,A,20,3
+Jun,Jun-17,Jun-17,L17,Aesthetics,Clinic visit,Owner,A,90,4
+Jun,Jun-18,Jun-18,L18,Pets,Food,Pip,A,21,5
+Jun,Jun-25,Jun-25,L25,Pets,Food,Rio,B,46,6
+Jun,Jun-30,Jun-30,L30,Pets,Bedding,Rio,B,19,6
+Jun,Jun-31,Jun-31,L31,Family,Parent support,Parent,B,85,7
+Jun,Jun-32,Jun-32,L32,Family,Study allowance,Adult child,C,65,7
+Jun,Jun-34,Jun-34,L34,Gifts,Holiday parcel,Parent,B,18,7
+Jun,Jun-43,Jun-43,L43,Work tools,AI workspace,Owner,A,19,10
+Jun,Jun-44,Jun-44,L44,Leisure,Streaming,Owner,A,7,10
+Jun,Jun-45,Jun-45,L45,Leisure,Books,Owner,A,10,10
+Jun,Jun-48,Jun-48,L48,Instalments,Device payment,Owner,A,45,11
+Jun,Jun-50,Jun-50,L50,Household,Supplies,Owner,A,14,12
+Jun,Jun-51,Jun-51,L51,Utilities,Energy,Owner,A,30,12
+Jun,Jun-52,Jun-52,L52,Utilities,Internet,Owner,A,11,12
+Jun,Jun-55,Jun-55,L55,Giving,Donation,Owner,A,5,7

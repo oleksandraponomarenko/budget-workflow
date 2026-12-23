@@ -1,0 +1,49 @@
+Month,Dimension,Group,Paid
+Jan,Home,A,662
+Jan,Home,B,137
+Jan,Home,C,65
+Jan,For,Owner,603
+Jan,For,Parent,85
+Jan,For,Adult child,65
+Jan,For,Pip,59
+Jan,For,Rio,52
+Feb,Home,A,760
+Feb,Home,B,163
+Feb,Home,C,65
+Feb,For,Owner,669
+Feb,For,Parent,85
+Feb,For,Adult child,65
+Feb,For,Pip,91
+Feb,For,Rio,78
+Mar,Home,A,784
+Mar,Home,B,131
+Mar,Home,C,95
+Mar,For,Owner,691
+Mar,For,Parent,85
+Mar,For,Adult child,95
+Mar,For,Pip,93
+Mar,For,Rio,46
+Apr,Home,A,700
+Apr,Home,B,178
+Apr,Home,C,65
+Apr,For,Owner,673
+Apr,For,Parent,85
+Apr,For,Adult child,65
+Apr,For,Pip,27
+Apr,For,Rio,93
+May,Home,A,727
+May,Home,B,155
+May,Home,C,65
+May,For,Owner,621
+May,For,Parent,85
+May,For,Adult child,65
+May,For,Pip,106
+May,For,Rio,70
+Jun,Home,A,613
+Jun,Home,B,168
+Jun,Home,C,65
+Jun,For,Owner,592
+Jun,For,Parent,103
+Jun,For,Adult child,65
+Jun,For,Pip,21
+Jun,For,Rio,65

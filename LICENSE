@@ -1,0 +1,18 @@
+Budget Workflow
+Copyright 2026 Oleksandra Ponomarenko
+
+Documentation and demonstration materials
+License: Creative Commons Attribution-NonCommercial 4.0 International.
+Scope: README.md, docs/, cases/, assets/, data/, Beyond-the-Spreadsheet.xlsx,
+and the original editorial content and illustrations in Field-guide.html.
+Full terms: LICENSES/CC-BY-NC-4.0.txt
+
+Software
+License: PolyForm Noncommercial License 1.0.0.
+Scope: build.py, check.py, and the original HTML, CSS, and script implementation
+in Field-guide.html.
+Required Notice: Copyright 2026 Oleksandra Ponomarenko
+Full terms: LICENSES/PolyForm-Noncommercial-1.0.0.txt
+
+Each grant applies only to rights held by the licensor.
+Third-party links, materials, and dependencies retain their own terms.

@@ -1,0 +1,11 @@
+Payment,When,Source,Observed,Clarification,Action
+Feb-ZOO,20 Feb,Capture B,112 posted,Which dog received each item?,Hold allocation until the owner responds
+Feb-ZOO,20 Feb,Receipt,6 lines,Who received the two food bags?,Receipt prices establish the split
+Feb-ZOO,20 Feb,Voice,Pip and Rio,"Small bag, coat, toy and 6 in treats for Pip. Rest for Rio.",Pip 58 + Rio 54 = 112
+Feb-ZOO,28 Feb,Capture C,112 repeated,"Same date, reference and amount",Overlap excluded. One payment remains.
+Feb-36,09 Feb,Plan,About 35,Private lesson expected,No posting yet
+Feb-36,10 Feb,Voice,38 paid,I paid the coach. The ticket was separate.,User reported. Await bank match.
+Feb-36,10 Feb,Capture A,38 posted,Match to voice report,Confirm once. Plan less paid = -3.
+Feb-35,10 Feb,Capture A,14 posted,Separate entry ticket,Same visit. Total paid 52.
+Feb-03,10 Feb,Voice + receipt,39 posted,"Dinner, fee and tip",Allocate 32 + 5 + 2
+Mar-11a,10 Mar,Voice,42 posted,Cream for several months,Compare with Mar-11b before forecasting

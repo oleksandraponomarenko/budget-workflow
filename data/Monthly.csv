@@ -1,0 +1,7 @@
+Month,Plan,Paid,Variance,Care in,Care used,Care close,Buffer in,Repair,Buffer close,Device due
+Jan,881,864,17,20,0,20,10,0,55,225
+Feb,942,988,-46,20,0,40,10,0,65,180
+Mar,929,1010,-81,20,0,60,10,0,75,135
+Apr,905,943,-38,20,0,80,10,55,30,90
+May,957,947,10,20,0,100,10,0,40,45
+Jun,866,846,20,20,90,30,10,0,50,0

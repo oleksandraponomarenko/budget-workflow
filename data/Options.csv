@@ -1,0 +1,9 @@
+Dog,From,Option,Status,Units,Rule
+Pip,Routine,Groom,Planned,32,Track separately from clinical care
+Pip,Concern,Exam,Paid in March,28,Same exam as the ledger entry
+Pip,Exam,Further tests,Conditional,40–75,Only if recommended
+Pip,Exam,Monitor,Alternative,Unknown,No automatic posting
+Pip,Elective,Procedure,Deferred,180,Revisit timing with clinician
+Rio,Routine,Prevention,Planned,15,Household B
+Rio,Concern,Visit,Paid in April,41,Owner reimburses parent once
+Rio,Visit,Follow-up,Conditional,Unknown,Confirm quote before budgeting

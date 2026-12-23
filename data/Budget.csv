@@ -1,0 +1,349 @@
+Month,Line,Category,Item,For,Plan,Paid,Variance,Case
+Jan,L01,Food,Market groceries,Owner,125,120,5,1
+Jan,L02,Food,Delivered groceries,Owner,45,45,0,1
+Jan,L03,Food,Prepared meal,Owner,25,24,1,1
+Jan,L04,Food,Delivery fee,Owner,5,5,0,1
+Jan,L05,Food,Tip,Owner,2,2,0,1
+Jan,L06,Food,Coffee,Owner,12,9,3,1
+Jan,L07,Food,Restaurant,Owner,0,0,0,1
+Jan,L08,Transport,Commute taxi,Owner,20,18,2,2
+Jan,L09,Transport,Vet taxi,Pip,0,0,0,2
+Jan,L10,Transport,Transit pass,Owner,16,16,0,2
+Jan,L11,Home care,Cream,Owner,20,18,2,3
+Jan,L12,Home care,Hair colour,Owner,0,0,0,3
+Jan,L13,Home care,Hygiene,Owner,8,8,0,3
+Jan,L14,Salon,Manicure,Owner,25,25,0,3
+Jan,L15,Salon,Pedicure,Owner,0,0,0,3
+Jan,L16,Salon,Haircut,Owner,0,0,0,3
+Jan,L17,Aesthetics,Clinic visit,Owner,0,0,0,4
+Jan,L18,Pets,Food,Pip,21,21,0,5
+Jan,L19,Pets,Prevention,Pip,0,0,0,5
+Jan,L20,Pets,Toys,Pip,6,6,0,5
+Jan,L21,Pets,Maltese grooming,Pip,32,32,0,5
+Jan,L22,Pets,Eye follow-up,Pip,0,0,0,5
+Jan,L23,Pets,Vet exam,Pip,0,0,0,5
+Jan,L24,Pets,Travel carrier,Pip,0,0,0,5
+Jan,L25,Pets,Food,Rio,46,46,0,6
+Jan,L26,Pets,Prevention,Rio,0,0,0,6
+Jan,L27,Pets,Toys,Rio,6,6,0,6
+Jan,L28,Pets,Boxer vet visit,Rio,0,0,0,6
+Jan,L29,Pets,Nail care,Rio,0,0,0,6
+Jan,L30,Pets,Bedding,Rio,0,0,0,6
+Jan,L31,Family,Parent support,Parent,85,85,0,7
+Jan,L32,Family,Study allowance,Adult child,65,65,0,7
+Jan,L33,Gifts,Birthday gift,Adult child,0,0,0,7
+Jan,L34,Gifts,Holiday parcel,Parent,0,0,0,7
+Jan,L35,Skating,Rink entry,Owner,14,14,0,8
+Jan,L36,Skating,Private coach,Owner,38,38,0,8
+Jan,L37,Skating,Group incl ice,Owner,0,0,0,8
+Jan,L38,Skating,Blade sharpening,Owner,0,0,0,8
+Jan,L39,Health,Quarterly supply,Owner,72,72,0,9
+Jan,L40,Health,Check-up,Owner,0,0,0,9
+Jan,L41,Health,Dental care,Owner,0,0,0,9
+Jan,L42,Work tools,Design software,Owner,12,12,0,10
+Jan,L43,Work tools,AI workspace,Owner,19,19,0,10
+Jan,L44,Leisure,Streaming,Owner,7,7,0,10
+Jan,L45,Leisure,Books,Owner,10,8,2,10
+Jan,L46,Education,Course,Owner,0,0,0,10
+Jan,L47,Writing,Editorial review,Owner,0,0,0,10
+Jan,L48,Instalments,Device payment,Owner,45,45,0,11
+Jan,L49,Household,Repair,Owner,0,0,0,12
+Jan,L50,Household,Supplies,Owner,14,14,0,12
+Jan,L51,Utilities,Energy,Owner,70,68,2,12
+Jan,L52,Utilities,Internet,Owner,11,11,0,12
+Jan,L53,Legal,Document fees,Owner,0,0,0,12
+Jan,L54,Clothing,Shoes,Owner,0,0,0,12
+Jan,L55,Giving,Donation,Owner,5,5,0,7
+Jan,L56,Pets,Winter jacket,Pip,0,0,0,5
+Jan,L57,Pets,Treats,Pip,0,0,0,5
+Jan,L58,Pets,Treats,Rio,0,0,0,6
+Feb,L01,Food,Market groceries,Owner,125,130,-5,1
+Feb,L02,Food,Delivered groceries,Owner,45,51,-6,1
+Feb,L03,Food,Prepared meal,Owner,25,32,-7,1
+Feb,L04,Food,Delivery fee,Owner,5,5,0,1
+Feb,L05,Food,Tip,Owner,2,2,0,1
+Feb,L06,Food,Coffee,Owner,12,14,-2,1
+Feb,L07,Food,Restaurant,Owner,20,22,-2,1
+Feb,L08,Transport,Commute taxi,Owner,20,24,-4,2
+Feb,L09,Transport,Vet taxi,Pip,0,0,0,2
+Feb,L10,Transport,Transit pass,Owner,16,16,0,2
+Feb,L11,Home care,Cream,Owner,20,20,0,3
+Feb,L12,Home care,Hair colour,Owner,12,12,0,3
+Feb,L13,Home care,Hygiene,Owner,8,8,0,3
+Feb,L14,Salon,Manicure,Owner,25,25,0,3
+Feb,L15,Salon,Pedicure,Owner,0,0,0,3
+Feb,L16,Salon,Haircut,Owner,24,24,0,3
+Feb,L17,Aesthetics,Clinic visit,Owner,0,0,0,4
+Feb,L18,Pets,Food,Pip,21,21,0,5
+Feb,L19,Pets,Prevention,Pip,15,15,0,5
+Feb,L20,Pets,Toys,Pip,7,7,0,5
+Feb,L21,Pets,Maltese grooming,Pip,0,0,0,5
+Feb,L22,Pets,Eye follow-up,Pip,18,18,0,5
+Feb,L23,Pets,Vet exam,Pip,0,0,0,5
+Feb,L24,Pets,Travel carrier,Pip,0,0,0,5
+Feb,L25,Pets,Food,Rio,46,46,0,6
+Feb,L26,Pets,Prevention,Rio,15,15,0,6
+Feb,L27,Pets,Toys,Rio,0,0,0,6
+Feb,L28,Pets,Boxer vet visit,Rio,0,0,0,6
+Feb,L29,Pets,Nail care,Rio,9,9,0,6
+Feb,L30,Pets,Bedding,Rio,0,0,0,6
+Feb,L31,Family,Parent support,Parent,85,85,0,7
+Feb,L32,Family,Study allowance,Adult child,65,65,0,7
+Feb,L33,Gifts,Birthday gift,Adult child,0,0,0,7
+Feb,L34,Gifts,Holiday parcel,Parent,0,0,0,7
+Feb,L35,Skating,Rink entry,Owner,14,14,0,8
+Feb,L36,Skating,Private coach,Owner,35,38,-3,8
+Feb,L37,Skating,Group incl ice,Owner,0,0,0,8
+Feb,L38,Skating,Blade sharpening,Owner,8,8,0,8
+Feb,L39,Health,Quarterly supply,Owner,0,0,0,9
+Feb,L40,Health,Check-up,Owner,0,0,0,9
+Feb,L41,Health,Dental care,Owner,0,0,0,9
+Feb,L42,Work tools,Design software,Owner,12,12,0,10
+Feb,L43,Work tools,AI workspace,Owner,19,19,0,10
+Feb,L44,Leisure,Streaming,Owner,7,7,0,10
+Feb,L45,Leisure,Books,Owner,10,13,-3,10
+Feb,L46,Education,Course,Owner,0,0,0,10
+Feb,L47,Writing,Editorial review,Owner,0,0,0,10
+Feb,L48,Instalments,Device payment,Owner,45,45,0,11
+Feb,L49,Household,Repair,Owner,0,0,0,12
+Feb,L50,Household,Supplies,Owner,14,14,0,12
+Feb,L51,Utilities,Energy,Owner,70,66,4,12
+Feb,L52,Utilities,Internet,Owner,11,11,0,12
+Feb,L53,Legal,Document fees,Owner,0,0,0,12
+Feb,L54,Clothing,Shoes,Owner,32,32,0,12
+Feb,L55,Giving,Donation,Owner,5,5,0,7
+Feb,L56,Pets,Winter jacket,Pip,20,24,-4,5
+Feb,L57,Pets,Treats,Pip,0,6,-6,5
+Feb,L58,Pets,Treats,Rio,0,8,-8,6
+Mar,L01,Food,Market groceries,Owner,140,142,-2,1
+Mar,L02,Food,Delivered groceries,Owner,45,34,11,1
+Mar,L03,Food,Prepared meal,Owner,26,26,0,1
+Mar,L04,Food,Delivery fee,Owner,5,5,0,1
+Mar,L05,Food,Tip,Owner,2,2,0,1
+Mar,L06,Food,Coffee,Owner,12,12,0,1
+Mar,L07,Food,Restaurant,Owner,0,0,0,1
+Mar,L08,Transport,Commute taxi,Owner,20,22,-2,2
+Mar,L09,Transport,Vet taxi,Pip,0,12,-12,2
+Mar,L10,Transport,Transit pass,Owner,16,16,0,2
+Mar,L11,Home care,Cream,Owner,20,84,-64,3
+Mar,L12,Home care,Hair colour,Owner,0,0,0,3
+Mar,L13,Home care,Hygiene,Owner,8,8,0,3
+Mar,L14,Salon,Manicure,Owner,25,25,0,3
+Mar,L15,Salon,Pedicure,Owner,20,20,0,3
+Mar,L16,Salon,Haircut,Owner,0,0,0,3
+Mar,L17,Aesthetics,Clinic visit,Owner,0,0,0,4
+Mar,L18,Pets,Food,Pip,21,21,0,5
+Mar,L19,Pets,Prevention,Pip,0,0,0,5
+Mar,L20,Pets,Toys,Pip,0,0,0,5
+Mar,L21,Pets,Maltese grooming,Pip,32,32,0,5
+Mar,L22,Pets,Eye follow-up,Pip,0,0,0,5
+Mar,L23,Pets,Vet exam,Pip,0,28,-28,5
+Mar,L24,Pets,Travel carrier,Pip,0,0,0,5
+Mar,L25,Pets,Food,Rio,46,46,0,6
+Mar,L26,Pets,Prevention,Rio,0,0,0,6
+Mar,L27,Pets,Toys,Rio,0,0,0,6
+Mar,L28,Pets,Boxer vet visit,Rio,0,0,0,6
+Mar,L29,Pets,Nail care,Rio,0,0,0,6
+Mar,L30,Pets,Bedding,Rio,0,0,0,6
+Mar,L31,Family,Parent support,Parent,85,85,0,7
+Mar,L32,Family,Study allowance,Adult child,65,65,0,7
+Mar,L33,Gifts,Birthday gift,Adult child,30,30,0,7
+Mar,L34,Gifts,Holiday parcel,Parent,0,0,0,7
+Mar,L35,Skating,Rink entry,Owner,0,0,0,8
+Mar,L36,Skating,Private coach,Owner,0,0,0,8
+Mar,L37,Skating,Group incl ice,Owner,35,35,0,8
+Mar,L38,Skating,Blade sharpening,Owner,0,0,0,8
+Mar,L39,Health,Quarterly supply,Owner,0,0,0,9
+Mar,L40,Health,Check-up,Owner,18,18,0,9
+Mar,L41,Health,Dental care,Owner,0,0,0,9
+Mar,L42,Work tools,Design software,Owner,12,12,0,10
+Mar,L43,Work tools,AI workspace,Owner,19,19,0,10
+Mar,L44,Leisure,Streaming,Owner,7,7,0,10
+Mar,L45,Leisure,Books,Owner,10,0,10,10
+Mar,L46,Education,Course,Owner,0,0,0,10
+Mar,L47,Writing,Editorial review,Owner,50,50,0,10
+Mar,L48,Instalments,Device payment,Owner,45,45,0,11
+Mar,L49,Household,Repair,Owner,0,0,0,12
+Mar,L50,Household,Supplies,Owner,14,14,0,12
+Mar,L51,Utilities,Energy,Owner,60,54,6,12
+Mar,L52,Utilities,Internet,Owner,11,11,0,12
+Mar,L53,Legal,Document fees,Owner,25,25,0,12
+Mar,L54,Clothing,Shoes,Owner,0,0,0,12
+Mar,L55,Giving,Donation,Owner,5,5,0,7
+Mar,L56,Pets,Winter jacket,Pip,0,0,0,5
+Mar,L57,Pets,Treats,Pip,0,0,0,5
+Mar,L58,Pets,Treats,Rio,0,0,0,6
+Apr,L01,Food,Market groceries,Owner,140,125,15,1
+Apr,L02,Food,Delivered groceries,Owner,45,42,3,1
+Apr,L03,Food,Prepared meal,Owner,26,19,7,1
+Apr,L04,Food,Delivery fee,Owner,5,5,0,1
+Apr,L05,Food,Tip,Owner,2,2,0,1
+Apr,L06,Food,Coffee,Owner,12,11,1,1
+Apr,L07,Food,Restaurant,Owner,25,24,1,1
+Apr,L08,Transport,Commute taxi,Owner,20,30,-10,2
+Apr,L09,Transport,Vet taxi,Pip,0,0,0,2
+Apr,L10,Transport,Transit pass,Owner,16,16,0,2
+Apr,L11,Home care,Cream,Owner,0,0,0,3
+Apr,L12,Home care,Hair colour,Owner,12,12,0,3
+Apr,L13,Home care,Hygiene,Owner,8,8,0,3
+Apr,L14,Salon,Manicure,Owner,30,30,0,3
+Apr,L15,Salon,Pedicure,Owner,0,0,0,3
+Apr,L16,Salon,Haircut,Owner,0,0,0,3
+Apr,L17,Aesthetics,Clinic visit,Owner,0,0,0,4
+Apr,L18,Pets,Food,Pip,21,21,0,5
+Apr,L19,Pets,Prevention,Pip,0,0,0,5
+Apr,L20,Pets,Toys,Pip,6,6,0,5
+Apr,L21,Pets,Maltese grooming,Pip,0,0,0,5
+Apr,L22,Pets,Eye follow-up,Pip,0,0,0,5
+Apr,L23,Pets,Vet exam,Pip,0,0,0,5
+Apr,L24,Pets,Travel carrier,Pip,38,0,38,5
+Apr,L25,Pets,Food,Rio,46,46,0,6
+Apr,L26,Pets,Prevention,Rio,0,0,0,6
+Apr,L27,Pets,Toys,Rio,6,6,0,6
+Apr,L28,Pets,Boxer vet visit,Rio,0,41,-41,6
+Apr,L29,Pets,Nail care,Rio,0,0,0,6
+Apr,L30,Pets,Bedding,Rio,0,0,0,6
+Apr,L31,Family,Parent support,Parent,85,85,0,7
+Apr,L32,Family,Study allowance,Adult child,65,65,0,7
+Apr,L33,Gifts,Birthday gift,Adult child,0,0,0,7
+Apr,L34,Gifts,Holiday parcel,Parent,0,0,0,7
+Apr,L35,Skating,Rink entry,Owner,14,14,0,8
+Apr,L36,Skating,Private coach,Owner,38,38,0,8
+Apr,L37,Skating,Group incl ice,Owner,0,0,0,8
+Apr,L38,Skating,Blade sharpening,Owner,0,0,0,8
+Apr,L39,Health,Quarterly supply,Owner,72,72,0,9
+Apr,L40,Health,Check-up,Owner,0,0,0,9
+Apr,L41,Health,Dental care,Owner,0,0,0,9
+Apr,L42,Work tools,Design software,Owner,12,12,0,10
+Apr,L43,Work tools,AI workspace,Owner,19,19,0,10
+Apr,L44,Leisure,Streaming,Owner,7,7,0,10
+Apr,L45,Leisure,Books,Owner,10,15,-5,10
+Apr,L46,Education,Course,Owner,0,0,0,10
+Apr,L47,Writing,Editorial review,Owner,0,0,0,10
+Apr,L48,Instalments,Device payment,Owner,45,45,0,11
+Apr,L49,Household,Repair,Owner,0,55,-55,12
+Apr,L50,Household,Supplies,Owner,14,14,0,12
+Apr,L51,Utilities,Energy,Owner,50,42,8,12
+Apr,L52,Utilities,Internet,Owner,11,11,0,12
+Apr,L53,Legal,Document fees,Owner,0,0,0,12
+Apr,L54,Clothing,Shoes,Owner,0,0,0,12
+Apr,L55,Giving,Donation,Owner,5,5,0,7
+Apr,L56,Pets,Winter jacket,Pip,0,0,0,5
+Apr,L57,Pets,Treats,Pip,0,0,0,5
+Apr,L58,Pets,Treats,Rio,0,0,0,6
+May,L01,Food,Market groceries,Owner,135,136,-1,1
+May,L02,Food,Delivered groceries,Owner,45,48,-3,1
+May,L03,Food,Prepared meal,Owner,26,27,-1,1
+May,L04,Food,Delivery fee,Owner,5,5,0,1
+May,L05,Food,Tip,Owner,2,2,0,1
+May,L06,Food,Coffee,Owner,12,9,3,1
+May,L07,Food,Restaurant,Owner,0,0,0,1
+May,L08,Transport,Commute taxi,Owner,20,16,4,2
+May,L09,Transport,Vet taxi,Pip,0,0,0,2
+May,L10,Transport,Transit pass,Owner,16,16,0,2
+May,L11,Home care,Cream,Owner,0,0,0,3
+May,L12,Home care,Hair colour,Owner,0,0,0,3
+May,L13,Home care,Hygiene,Owner,8,8,0,3
+May,L14,Salon,Manicure,Owner,30,30,0,3
+May,L15,Salon,Pedicure,Owner,0,0,0,3
+May,L16,Salon,Haircut,Owner,24,24,0,3
+May,L17,Aesthetics,Clinic visit,Owner,0,0,0,4
+May,L18,Pets,Food,Pip,21,21,0,5
+May,L19,Pets,Prevention,Pip,15,15,0,5
+May,L20,Pets,Toys,Pip,0,0,0,5
+May,L21,Pets,Maltese grooming,Pip,32,32,0,5
+May,L22,Pets,Eye follow-up,Pip,0,0,0,5
+May,L23,Pets,Vet exam,Pip,0,0,0,5
+May,L24,Pets,Travel carrier,Pip,38,38,0,5
+May,L25,Pets,Food,Rio,46,46,0,6
+May,L26,Pets,Prevention,Rio,15,15,0,6
+May,L27,Pets,Toys,Rio,0,0,0,6
+May,L28,Pets,Boxer vet visit,Rio,0,0,0,6
+May,L29,Pets,Nail care,Rio,9,9,0,6
+May,L30,Pets,Bedding,Rio,0,0,0,6
+May,L31,Family,Parent support,Parent,85,85,0,7
+May,L32,Family,Study allowance,Adult child,65,65,0,7
+May,L33,Gifts,Birthday gift,Adult child,0,0,0,7
+May,L34,Gifts,Holiday parcel,Parent,0,0,0,7
+May,L35,Skating,Rink entry,Owner,14,14,0,8
+May,L36,Skating,Private coach,Owner,38,38,0,8
+May,L37,Skating,Group incl ice,Owner,0,0,0,8
+May,L38,Skating,Blade sharpening,Owner,0,0,0,8
+May,L39,Health,Quarterly supply,Owner,0,0,0,9
+May,L40,Health,Check-up,Owner,0,0,0,9
+May,L41,Health,Dental care,Owner,45,45,0,9
+May,L42,Work tools,Design software,Owner,0,0,0,10
+May,L43,Work tools,AI workspace,Owner,19,19,0,10
+May,L44,Leisure,Streaming,Owner,7,7,0,10
+May,L45,Leisure,Books,Owner,10,6,4,10
+May,L46,Education,Course,Owner,60,60,0,10
+May,L47,Writing,Editorial review,Owner,0,0,0,10
+May,L48,Instalments,Device payment,Owner,45,45,0,11
+May,L49,Household,Repair,Owner,0,0,0,12
+May,L50,Household,Supplies,Owner,14,14,0,12
+May,L51,Utilities,Energy,Owner,40,36,4,12
+May,L52,Utilities,Internet,Owner,11,11,0,12
+May,L53,Legal,Document fees,Owner,0,0,0,12
+May,L54,Clothing,Shoes,Owner,0,0,0,12
+May,L55,Giving,Donation,Owner,5,5,0,7
+May,L56,Pets,Winter jacket,Pip,0,0,0,5
+May,L57,Pets,Treats,Pip,0,0,0,5
+May,L58,Pets,Treats,Rio,0,0,0,6
+Jun,L01,Food,Market groceries,Owner,135,130,5,1
+Jun,L02,Food,Delivered groceries,Owner,45,39,6,1
+Jun,L03,Food,Prepared meal,Owner,26,25,1,1
+Jun,L04,Food,Delivery fee,Owner,5,5,0,1
+Jun,L05,Food,Tip,Owner,2,2,0,1
+Jun,L06,Food,Coffee,Owner,12,12,0,1
+Jun,L07,Food,Restaurant,Owner,25,28,-3,1
+Jun,L08,Transport,Commute taxi,Owner,20,18,2,2
+Jun,L09,Transport,Vet taxi,Pip,0,0,0,2
+Jun,L10,Transport,Transit pass,Owner,16,16,0,2
+Jun,L11,Home care,Cream,Owner,20,16,4,3
+Jun,L12,Home care,Hair colour,Owner,12,12,0,3
+Jun,L13,Home care,Hygiene,Owner,8,8,0,3
+Jun,L14,Salon,Manicure,Owner,30,30,0,3
+Jun,L15,Salon,Pedicure,Owner,20,20,0,3
+Jun,L16,Salon,Haircut,Owner,0,0,0,3
+Jun,L17,Aesthetics,Clinic visit,Owner,90,90,0,4
+Jun,L18,Pets,Food,Pip,21,21,0,5
+Jun,L19,Pets,Prevention,Pip,0,0,0,5
+Jun,L20,Pets,Toys,Pip,0,0,0,5
+Jun,L21,Pets,Maltese grooming,Pip,0,0,0,5
+Jun,L22,Pets,Eye follow-up,Pip,0,0,0,5
+Jun,L23,Pets,Vet exam,Pip,0,0,0,5
+Jun,L24,Pets,Travel carrier,Pip,0,0,0,5
+Jun,L25,Pets,Food,Rio,46,46,0,6
+Jun,L26,Pets,Prevention,Rio,0,0,0,6
+Jun,L27,Pets,Toys,Rio,0,0,0,6
+Jun,L28,Pets,Boxer vet visit,Rio,0,0,0,6
+Jun,L29,Pets,Nail care,Rio,0,0,0,6
+Jun,L30,Pets,Bedding,Rio,19,19,0,6
+Jun,L31,Family,Parent support,Parent,85,85,0,7
+Jun,L32,Family,Study allowance,Adult child,65,65,0,7
+Jun,L33,Gifts,Birthday gift,Adult child,0,0,0,7
+Jun,L34,Gifts,Holiday parcel,Parent,18,18,0,7
+Jun,L35,Skating,Rink entry,Owner,0,0,0,8
+Jun,L36,Skating,Private coach,Owner,0,0,0,8
+Jun,L37,Skating,Group incl ice,Owner,0,0,0,8
+Jun,L38,Skating,Blade sharpening,Owner,0,0,0,8
+Jun,L39,Health,Quarterly supply,Owner,0,0,0,9
+Jun,L40,Health,Check-up,Owner,0,0,0,9
+Jun,L41,Health,Dental care,Owner,0,0,0,9
+Jun,L42,Work tools,Design software,Owner,0,0,0,10
+Jun,L43,Work tools,AI workspace,Owner,19,19,0,10
+Jun,L44,Leisure,Streaming,Owner,7,7,0,10
+Jun,L45,Leisure,Books,Owner,10,10,0,10
+Jun,L46,Education,Course,Owner,0,0,0,10
+Jun,L47,Writing,Editorial review,Owner,0,0,0,10
+Jun,L48,Instalments,Device payment,Owner,45,45,0,11
+Jun,L49,Household,Repair,Owner,0,0,0,12
+Jun,L50,Household,Supplies,Owner,14,14,0,12
+Jun,L51,Utilities,Energy,Owner,35,30,5,12
+Jun,L52,Utilities,Internet,Owner,11,11,0,12
+Jun,L53,Legal,Document fees,Owner,0,0,0,12
+Jun,L54,Clothing,Shoes,Owner,0,0,0,12
+Jun,L55,Giving,Donation,Owner,5,5,0,7
+Jun,L56,Pets,Winter jacket,Pip,0,0,0,5
+Jun,L57,Pets,Treats,Pip,0,0,0,5
+Jun,L58,Pets,Treats,Rio,0,0,0,6

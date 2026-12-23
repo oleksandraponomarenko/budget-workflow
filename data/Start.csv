@@ -1,0 +1,9 @@
+Open,How to read,Boundary
+Monthly,January to June. Positive variance means under plan.,Demo units. Opening reserves 0 and 45. Device balance 270.
+Evidence,"Follow a screenshot, receipt and spoken clarification.",Illustrative dialogue. No audio or bank access.
+Payments,One row per posted debit. Gaps should equal zero.,Payment total is an independent control.
+Ledger,Filter payment ID Feb-ZOO or visit Feb-ICE.,Owner paid all rows. Amber amounts are inputs.
+Budget,One row per month and line. Filter by case.,Amber targets are inputs. Paid follows Ledger.
+Views,Review by household or beneficiary.,Each view covers the same money. Never add the views.
+Options,Follow clinical branches and alternative costs.,Conditional estimates stay outside actuals.
+Cases,Compare owner decisions with agent work.,Read the companion Markdown files for details.
