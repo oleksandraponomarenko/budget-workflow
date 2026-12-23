@@ -32,5 +32,5 @@ My role was to design the routine around how I actually manage money, decide whi
 - [Budget collaboration case](budget-collaboration-case.md) — a close look at one decision and how I corrected the agent's reasoning.
 - [Budget agent instructions](budget-agent-instructions.md) — reusable instructions for reconciliation, decision support, and communication.
 
-A blank workbook could be added later as an optional example after checking that it contains no personal data, comments, or hidden records. The working budget and its source material are private.
+The [demo workbook](../Beyond-the-Spreadsheet.xlsx) uses synthetic data. The working budget and its source material are private.
 
