@@ -5,7 +5,9 @@ This case study includes a reusable Excel workbook, six months of synthetic data
 
 **The owner makes every purchase, places every order and executes every payment herself.** She alone controls her accounts. In this workflow the agent has no access to banking, checkout, payment credentials or money movement. It can research public prices, summarize records the owner shares, reconcile a budget spreadsheet and help plan. A spoken confirmation explains a record. It never authorizes a transaction.
 
-[Open the workbook](Beyond-the-Spreadsheet.xlsx) · [Browse 12 cases](docs/index.md) · [See the evidence trail](data/Evidence.csv) · [Download the offline guide](Field-guide.html)
+**[Open the field guide](https://oleksandraponomarenko.github.io/budget-workflow/Field-guide.html)** · [Open the workbook](Beyond-the-Spreadsheet.xlsx) · [Browse 12 cases](docs/index.md) · [See the evidence trail](data/Evidence.csv)
+
+For offline use, open the [standalone HTML file](Field-guide.html), select **Download raw file** and open the saved file in your browser.
 
 A statement shows a single debit from a pet shop. Which dog got the coat? Which food went to the mother's home? If a later screenshot shows the same debit, how many purchases were there?
 
